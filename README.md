@@ -91,8 +91,5 @@ Screen recordings demonstrating pure rotation rejection (blocked command), circu
 In the clamped case, the steering angle is saturated at the physical limit (≈ 37.002°).
 
 ## Systemd Service
-To enable automatic startup of the diff_to_ackermann conversion node at boot time, a systemd service is available in the [Systemd service](src/diff_to_ackermann/systemd/) directory.
+To enable automatic startup of the diff_to_ackermann conversion node at boot time, a systemd service is available in the [systemd](src/diff_to_ackermann/systemd/) directory.
 The service ensures that the ROS 2 environment is properly sourced and that the node is launched after the network is available.
-
-
-```
